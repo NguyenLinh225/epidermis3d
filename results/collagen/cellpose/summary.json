@@ -1,0 +1,35 @@
+{
+  "file": "Fig1H_Cdkn1b_wt_day1.tif",
+  "backend": "cellpose",
+  "voxel_um": [
+    0.5,
+    0.08,
+    0.08
+  ],
+  "parameters": {
+    "diameter": 7.0,
+    "apical": "low",
+    "basal_max_height": 8.0
+  },
+  "n_nuclei": 159,
+  "n_basal": 99,
+  "n_suprabasal": 60,
+  "surface_rmse_um": 0.771,
+  "median_whole_nuclei": {
+    "basal": {
+      "max_area_xy": 35.6,
+      "volume": 260.74,
+      "compaction_mean": 111.32
+    },
+    "suprabasal": {
+      "max_area_xy": 58.12,
+      "volume": 338.66,
+      "compaction_mean": 83.29
+    }
+  },
+  "collagen_minus_surface_um": {
+    "median": -0.421,
+    "sd": 0.851,
+    "tiles": 483
+  }
+}

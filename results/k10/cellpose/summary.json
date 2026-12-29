@@ -1,0 +1,31 @@
+{
+  "file": "Fig4B_K10rtta_doxy.tif",
+  "backend": "cellpose",
+  "voxel_um": [
+    0.5,
+    0.08,
+    0.08
+  ],
+  "parameters": {
+    "diameter": 7.0,
+    "apical": "low",
+    "basal_max_height": 8.0
+  },
+  "n_nuclei": 59,
+  "n_basal": 49,
+  "n_suprabasal": 10,
+  "surface_rmse_um": 0.961,
+  "median_whole_nuclei": {
+    "basal": {
+      "max_area_xy": 32.17,
+      "volume": 219.92,
+      "compaction_mean": 115.04
+    },
+    "suprabasal": {
+      "max_area_xy": 73.01,
+      "volume": 382.12,
+      "compaction_mean": 87.11
+    }
+  },
+  "basal_spearman_height_vs_marker": 0.457
+}

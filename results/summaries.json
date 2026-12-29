@@ -1,0 +1,134 @@
+{
+  "k10/cellpose": {
+    "file": "Fig4B_K10rtta_doxy.tif",
+    "backend": "cellpose",
+    "voxel_um": [
+      0.5,
+      0.08,
+      0.08
+    ],
+    "parameters": {
+      "diameter": 7.0,
+      "apical": "low",
+      "basal_max_height": 8.0
+    },
+    "n_nuclei": 59,
+    "n_basal": 49,
+    "n_suprabasal": 10,
+    "surface_rmse_um": 0.961,
+    "median_whole_nuclei": {
+      "basal": {
+        "max_area_xy": 32.17,
+        "volume": 219.92,
+        "compaction_mean": 115.04
+      },
+      "suprabasal": {
+        "max_area_xy": 73.01,
+        "volume": 382.12,
+        "compaction_mean": 87.11
+      }
+    },
+    "basal_spearman_height_vs_marker": 0.457
+  },
+  "k10/classical": {
+    "file": "Fig4B_K10rtta_doxy.tif",
+    "backend": "classical",
+    "voxel_um": [
+      0.5,
+      0.08,
+      0.08
+    ],
+    "parameters": {
+      "diameter": 7.0,
+      "apical": "low",
+      "basal_max_height": 8.0
+    },
+    "n_nuclei": 53,
+    "n_basal": 46,
+    "n_suprabasal": 7,
+    "surface_rmse_um": 0.912,
+    "median_whole_nuclei": {
+      "basal": {
+        "max_area_xy": 33.87,
+        "volume": 222.22,
+        "compaction_mean": 116.25
+      },
+      "suprabasal": {
+        "max_area_xy": 137.72,
+        "volume": 1293.52,
+        "compaction_mean": 68.53
+      }
+    },
+    "basal_spearman_height_vs_marker": 0.406
+  },
+  "collagen/cellpose": {
+    "file": "Fig1H_Cdkn1b_wt_day1.tif",
+    "backend": "cellpose",
+    "voxel_um": [
+      0.5,
+      0.08,
+      0.08
+    ],
+    "parameters": {
+      "diameter": 7.0,
+      "apical": "low",
+      "basal_max_height": 8.0
+    },
+    "n_nuclei": 159,
+    "n_basal": 99,
+    "n_suprabasal": 60,
+    "surface_rmse_um": 0.771,
+    "median_whole_nuclei": {
+      "basal": {
+        "max_area_xy": 35.6,
+        "volume": 260.74,
+        "compaction_mean": 111.32
+      },
+      "suprabasal": {
+        "max_area_xy": 58.12,
+        "volume": 338.66,
+        "compaction_mean": 83.29
+      }
+    },
+    "collagen_minus_surface_um": {
+      "median": -0.421,
+      "sd": 0.851,
+      "tiles": 483
+    }
+  },
+  "collagen/classical": {
+    "file": "Fig1H_Cdkn1b_wt_day1.tif",
+    "backend": "classical",
+    "voxel_um": [
+      0.5,
+      0.08,
+      0.08
+    ],
+    "parameters": {
+      "diameter": 7.0,
+      "apical": "low",
+      "basal_max_height": 8.0
+    },
+    "n_nuclei": 206,
+    "n_basal": 103,
+    "n_suprabasal": 103,
+    "surface_rmse_um": 0.747,
+    "median_whole_nuclei": {
+      "basal": {
+        "max_area_xy": 40.29,
+        "volume": 292.0,
+        "compaction_mean": 106.14
+      },
+      "suprabasal": {
+        "max_area_xy": 59.85,
+        "volume": 381.48,
+        "compaction_mean": 85.15
+      }
+    },
+    "collagen_minus_surface_um": {
+      "median": -0.581,
+      "sd": 0.86,
+      "tiles": 483
+    }
+  }
+}

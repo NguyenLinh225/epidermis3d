@@ -1,0 +1,15 @@
+stack,check,value,n
+k10,"nuclei matched by both back ends (IoU > 0.5), F1",0.839,59 vs 53 nuclei
+collagen,"nuclei matched by both back ends (IoU > 0.5), F1",0.756,159 vs 206 nuclei
+k10,"basal chromatin profile vs authors, Pearson r",0.864,32 nuclei
+k10,basal mean chromatin level (authors 98.9),113.4,32 nuclei
+k10,"suprabasal chromatin profile vs authors, Pearson r",0.953,4 nuclei
+k10,suprabasal mean chromatin level (authors 77.4),86.7,4 nuclei
+collagen,"basal chromatin profile vs authors, Pearson r",0.888,82 nuclei
+collagen,basal mean chromatin level (authors 98.9),109.8,82 nuclei
+collagen,"suprabasal chromatin profile vs authors, Pearson r",0.953,41 nuclei
+collagen,suprabasal mean chromatin level (authors 77.4),82.9,41 nuclei
+collagen,"collagen depth minus fitted surface, um (cellpose)",-0.421,"SD 0.851, 483 tiles"
+k10,"height vs K10 within basal layer, Spearman (cellpose)",0.457,"49 nuclei, one field"
+collagen,"collagen depth minus fitted surface, um (classical)",-0.581,"SD 0.86, 483 tiles"
+k10,"height vs K10 within basal layer, Spearman (classical)",0.406,"46 nuclei, one field"

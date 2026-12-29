@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epidermis3d"
+version = "0.1.0"
+description = "3D nuclear quantification along the epidermal differentiation axis"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = "MIT"
+authors = [{ name = "Nguyen Linh" }]
+dependencies = ["numpy", "scipy", "pandas", "scikit-image", "tifffile", "imagecodecs", "matplotlib"]
+
+[project.optional-dependencies]
+cellpose = ["cellpose>=3.1,<4"]
+test = ["pytest"]
+reproduce = ["openpyxl"]
+
+[tool.setuptools]
+packages = ["epidermis3d"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
